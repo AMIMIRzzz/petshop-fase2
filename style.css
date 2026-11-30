@@ -1,0 +1,36 @@
+/* Estilos customizados do PetShop Amigo Fiel - Fase 2 */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Padronização das imagens do carrossel Bootstrap */
+.carrossel-img {
+    height: 400px;
+    object-fit: cover;
+    filter: brightness(0.85);
+}
+
+/* Padronização das imagens dos cards de produtos */
+.produto-img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Destaque visual de foco para navegação via teclado (Acessibilidade) */
+a:focus,
+button:focus,
+input:focus,
+select:focus {
+    outline: 3px solid #ffc107 !important;
+    outline-offset: 2px;
+}
+
+/* Efeito suave nos cards de produto */
+.card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
